@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>센텀어학원 크리스마스 초대장</title>
+<meta name="claude:search" content="센텀어학원 크리스마스 이벤트 모바일 초대장. 봉투를 누르면 일시, 장소, 프로그램, 참석 안내가 열립니다. 재원생과 비재원생 모두 초대하는 카카오톡 공유용 초대장 페이지.">
+<meta property="og:title" content="🎄 센텀어학원 크리스마스에 초대합니다">
+<meta property="og:description" content="재원생·친구·가족 모두 환영! 봉투를 열어 자세한 내용을 확인하세요.">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf3e8;--card:#fffdf9;--ink:#2b2220;--sub:#6e5f58;--red:#b3262d;--green:#1f5a41;--gold:#c9a24a;--line:#eadcc8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1413;--card:#261c1a;--ink:#f6ece2;--sub:#c4b2a6;--red:#e0555b;--green:#6fc29a;--gold:#e0bd68;--line:#3b2d29}}
+:root[data-theme="dark"]{--bg:#1a1413;--card:#261c1a;--ink:#f6ece2;--sub:#c4b2a6;--red:#e0555b;--green:#6fc29a;--gold:#e0bd68;--line:#3b2d29}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Gowun Batang','Noto Serif KR','Apple SD Gothic Neo',serif;line-height:1.7;min-height:100vh;overflow-x:hidden}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.snow i{position:absolute;top:-10px;color:var(--gold);opacity:.7;animation:fall linear infinite;font-style:normal}
+@keyframes fall{to{transform:translateY(110vh) rotate(180deg)}}
+#cover{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px;text-align:center;transition:opacity .6s}
+#cover.gone{opacity:0;pointer-events:none}
+.env{position:relative;width:min(300px,80vw);height:200px;background:var(--red);border-radius:8px;box-shadow:0 12px 30px rgba(0,0,0,.25);cursor:pointer;border:0;padding:0;color:inherit}
+.env::before{content:"";position:absolute;inset:0;border-radius:8px;background:linear-gradient(135deg,transparent 49%,rgba(0,0,0,.12) 50%) left/50% 100% no-repeat,linear-gradient(225deg,transparent 49%,rgba(0,0,0,.12) 50%) right/50% 100% no-repeat}
+.flap{position:absolute;left:0;top:0;width:100%;height:60%;background:#c63a40;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s}
+.env.open .flap{transform:rotateX(180deg)}
+.seal{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);font-size:34px;z-index:2;transition:opacity .4s}
+.env.open .seal{opacity:0}
+#cover h1{margin:0;font-size:1.5rem;color:var(--red)}
+#cover p{margin:0;color:var(--sub)}
+.tap{animation:pulse 1.6s infinite;font-size:.95rem}
+@keyframes pulse{50%{opacity:.4}}
+#inv{position:relative;z-index:1;display:none;max-width:480px;margin:0 auto;padding:28px 20px 60px}
+#inv.show{display:block;animation:rise .9s both}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 22px;margin-bottom:16px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.hero{text-align:center;border-top:6px solid var(--red)}
+.hero .tree{font-size:46px}
+.hero small{color:var(--green);letter-spacing:.2em;font-weight:700}
+.hero h2{margin:6px 0 10px;font-size:1.7rem;line-height:1.35}
+.hero h2 em{color:var(--red);font-style:normal}
+.hero p{margin:0;color:var(--sub)}
+.tag{display:inline-block;margin-top:14px;padding:4px 14px;border-radius:99px;background:var(--green);color:#fff;font-size:.85rem}
+h3{margin:0 0 12px;font-size:1.1rem;color:var(--red)}
+dl{margin:0;display:grid;grid-template-columns:72px 1fr;gap:10px 8px}
+dt{color:var(--green);font-weight:700}
+dd{margin:0}
+ul{margin:0;padding:0;list-style:none}
+li{padding:10px 0;border-bottom:1px dashed var(--line)}
+li:last-child{border:0}
+li b{display:block}
+li span{color:var(--sub);font-size:.92rem}
+.note{font-size:.92rem;color:var(--sub);margin:10px 0 0}
+.btns{display:grid;gap:10px;margin-top:6px}
+.btn{display:block;text-align:center;padding:14px;border-radius:12px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-family:inherit;border:0;font-size:1rem;cursor:pointer}
+.btn.alt{background:transparent;color:var(--green);border:1.5px solid var(--green)}
+.foot{text-align:center;color:var(--sub);font-size:.9rem;margin-top:22px}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+
+<section id="cover">
+  <p>🎄 센텀어학원에서 도착한</p>
+  <h1>크리스마스 초대장</h1>
+  <button class="env" id="env" aria-label="초대장 열기"><div class="flap"></div><div class="seal">🎅</div></button>
+  <p class="tap">봉투를 눌러 열어보세요</p>
+</section>
+
+<main id="inv">
+  <div class="card hero">
+    <div class="tree">🎄</div>
+    <small>MERRY CHRISTMAS</small>
+    <h2>센텀어학원<br><em>크리스마스 파티</em>에<br>초대합니다</h2>
+    <p>한 해 동안 함께해 주셔서 감사합니다.<br>영어로 웃고 즐기는 특별한 하루,<br>친구와 함께 오세요!</p>
+    <span class="tag">재원생 · 비재원생 누구나 환영</span>
+  </div>
+
+  <div class="card">
+    <h3>📍 행사 안내</h3>
+    <dl>
+      <dt>일시</dt><dd>2026년 12월 21일(월)</dd>
+      <dt>장소</dt><dd>센텀어학원 (선수촌로74-11 2층 · 장산초 후문)</dd>
+      <dt>대상</dt><dd>재원생 및 재원생 친구, 비재원생</dd>
+      <dt>참고</dt><dd>비재원생의 차량 이용은 따로 지원되지 않습니다.</dd>
+    </dl>
+  </div>
+
+  <div class="card">
+    <h3>🎁 프로그램</h3>
+    <ul>
+      <li><b>🧦 위시삭스 만들기</b><span>나만의 소원을 담은 크리스마스 양말 만들기</span></li>
+      <li><b>🎄 크리스마스 마켓</b><span>친구들과 함께 즐기는 작은 마켓</span></li>
+      <li><b>🍪 간식</b><span>맛있는 간식 제공</span></li>
+    </ul>
+    <p class="note">※ 프로그램은 현장 상황에 따라 변경될 수 있습니다.</p>
+  </div>
+
+  <div class="card">
+    <h3>💌 비재원생 친구분께</h3>
+    <p style="margin:0">센텀어학원이 처음이어도 괜찮아요. 편하게 오셔서 수업 분위기를 체험해 보세요. 원하시면 현장에서 <b>무료 레벨 테스트 및 상담</b>도 도와드립니다.</p>
+  </div>
+
+  <div class="card">
+    <h3>✅ 참석 신청</h3>
+    <p style="margin:0 0 12px">준비를 위해 <b>12월 18일(금)</b>까지 알려주세요. 이름, 학년, 참석 인원을 말씀해 주시면 됩니다.</p>
+    <div class="btns">
+      <a class="btn" href="tel:051-529-7300">전화로 신청하기</a>
+      <a class="btn alt" href="https://form.naver.com">네이버 폼으로 신청하기</a>
+    </div>
+    <p class="note">문의 051-529-7300</p>
+  </div>
+
+  <div class="foot">🎅 센텀어학원 원장·선생님 일동<br>메리 크리스마스!</div>
+</main>
+
+<script>
+(function(){
+  var s=document.getElementById('snow'),c=['❄','✦','❅'];
+  for(var i=0;i<22;i++){var e=document.createElement('i');e.textContent=c[i%3];
+    e.style.left=Math.random()*100+'%';e.style.fontSize=(10+Math.random()*14)+'px';
+    e.style.animationDuration=(7+Math.random()*9)+'s';e.style.animationDelay=(-Math.random()*12)+'s';s.appendChild(e);}
+  var env=document.getElementById('env'),cover=document.getElementById('cover'),inv=document.getElementById('inv');
+  env.addEventListener('click',function(){
+    env.classList.add('open');
+    setTimeout(function(){cover.classList.add('gone');},700);
+    setTimeout(function(){cover.style.display='none';inv.classList.add('show');window.scrollTo(0,0);},1250);
+  });
+})();
+</script>
+</body>
+</html>
